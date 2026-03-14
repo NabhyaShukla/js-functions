@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions 1</title>
+
+    <style>
+        .result{
+            color: rgb(244, 186, 186);
+            padding: 10px 20px;
+            background-color: rgb(51, 22, 32);
+            border: 2px solid darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <p id="demo"></p>
+    <button id="btn" onclick="addNums(5)">Display Calculation (1)</button>
+    <button id="btn" onclick="addNums(5, 25)">Display Calculation (2)</button>
+
+    <script>
+        function addNums(x, y){
+
+            if (y === undefined) {
+                y = 10
+            }
+            document.getElementById("demo").innerHTML = x + y;
+            document.getElementById("demo").classList.add("result")
+        }
+    </script>
+    
+</body>
+</html>
