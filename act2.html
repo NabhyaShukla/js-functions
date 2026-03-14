@@ -3,9 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Functions as Expressions</title>
+
+    <style>
+        .result{
+            padding: 2rem;
+            background-color: black;
+            height: 95px;
+            width: 95px;
+            
+            color: yellowgreen;
+            font-size: 60px;
+            border: 2px solid yellow;
+            border-radius: 50%;
+            box-shadow: 0px 2px 3px 0px lightgray;
+        }
+
+        button{
+            bottom: none;
+            background-color: lightgreen;
+            padding: 10px 14px;
+            font-size: 20px;
+            border-radius: 4px;
+        }
+
+        button:hover{
+            cursor: pointer;
+            background-color: green;
+            color: white;
+            transition: 0.7s;
+        }
+    </style>
 </head>
 <body>
+
+    <p id="demo"></p>
+    <button onclick="addNums(10, 20)">Add</button>
+
+    <script>
+
+        var addNums = function(x, y){
+            document.getElementById("demo").innerHTML = x + y;
+            document.getElementById("demo").classList.add("result");
+
+        }
+    </script>
     
 </body>
 </html>
